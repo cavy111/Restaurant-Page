@@ -1,0 +1,17 @@
+button{
+    background-color: burlywood;
+    border-radius: 5px;
+    border: none;
+    padding: 10px;
+}
+
+#content{
+    text-align: center;
+    background-color: burlywood;
+}
+
+.our-story{
+    text-align: start;
+}
+
+
